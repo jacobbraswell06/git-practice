@@ -1,7 +1,11 @@
 # git-practice
 some practice to learn git
 
-Hello Git!
+## Hello Git!
 
-MAIN branch change!
-Feature branch change
+- MAIN branch change!
+- Feature branch change
+
+this is a test
+```python
+c = 'test'
